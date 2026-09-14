@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/economist/static/css/main.a571c5a8.css",
-    "main.js": "/economist/static/js/main.6cb51f00.js",
+    "main.js": "/economist/static/js/main.5e5d226c.js",
     "static/js/453.73bca58e.chunk.js": "/economist/static/js/453.73bca58e.chunk.js",
     "static/media/The_Economics_of_Sovereignty__Phased_Virtual_Currency_and_Coalition_Reserve_Entity.pdf": "/economist/static/media/The_Economics_of_Sovereignty__Phased_Virtual_Currency_and_Coalition_Reserve_Entity.a12f97f2239f7534a72e.pdf",
     "static/media/AddictiveAuctions.pdf": "/economist/static/media/AddictiveAuctions.fea57be7e7d2c2b61478.pdf",
     "index.html": "/economist/index.html",
     "main.a571c5a8.css.map": "/economist/static/css/main.a571c5a8.css.map",
-    "main.6cb51f00.js.map": "/economist/static/js/main.6cb51f00.js.map",
+    "main.5e5d226c.js.map": "/economist/static/js/main.5e5d226c.js.map",
     "453.73bca58e.chunk.js.map": "/economist/static/js/453.73bca58e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.a571c5a8.css",
-    "static/js/main.6cb51f00.js"
+    "static/js/main.5e5d226c.js"
   ]
 }
